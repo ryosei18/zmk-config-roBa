@@ -1,0 +1,3 @@
+[submodule "zmk-layout-shift"]
+	path = zmk-layout-shift
+	url = https://github.com/kot149/zmk-layout-shift.git
